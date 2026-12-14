@@ -6,7 +6,7 @@ namespace lesson1
 {
     public class Math
     {
-        public double Sum(int[] numbers) // заменили internal protected на public
+        public double Sum(int[] numbers) 
         {
             var result = 0;
             foreach (var elm in numbers)
@@ -23,7 +23,7 @@ namespace lesson1
             return result;
         }
 
-        public double Min(int[] numbers) // заменили protected на public
+        public double Min(int[] numbers)
         {
             var result = numbers[0];
             foreach (var elm in numbers)
